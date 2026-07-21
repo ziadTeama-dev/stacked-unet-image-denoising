@@ -1,0 +1,8 @@
+torch
+torchvision
+streamlit
+matplotlib
+Pillow
+tensorboard
+tqdm
+numpy
